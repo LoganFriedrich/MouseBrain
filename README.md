@@ -2,6 +2,10 @@
 
 Unified package for whole-brain (3D cleared) and slice (2D) tissue analysis tools.
 
+Looking after an installation, or changing the code? Start with
+[docs/MAINTAINING.md](docs/MAINTAINING.md); every document is listed in
+[docs/README.md](docs/README.md).
+
 ## Installation
 
 You need a conda environment with Python 3.9 or newer. Open an Anaconda Prompt
